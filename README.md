@@ -210,7 +210,7 @@ laras-tts-server/
 │   ├── download-models.sh       # unduh + verifikasi sha256 model
 │   ├── fetch-binary.py          # ambil binary arm64 dari GHCR (tanpa Docker)
 │   ├── set-voice.sh             # ganti referensi via CLI
-│   ├── start.sh stop.sh restart.sh status.sh logs.sh
+│   ├── start.sh stop.sh restart.sh status.sh logs.sh autostart.sh
 ├── android/                     # proyek Android (Kotlin + Compose)
 ├── logs/                        # engine.log, api.log
 └── run/                         # PID file
@@ -293,6 +293,23 @@ sebelum membunuh, jadi tidak mungkin salah membunuh proses OpenCode atau PID yan
 dipakai ulang.
 
 Log: `logs/engine.log`, `logs/api.log`.
+
+### Nyalakan otomatis
+
+`scripts/autostart.sh` menyalakan server hanya kalau belum hidup (aman dipanggil
+berulang). Skrip ini dipanggil otomatis saat terminal Ubuntu dibuka — lewat
+`/root/start-all.sh` yang sudah terpasang di `~/.bashrc` — jadi setelah Termux
+ditutup lalu dibuka lagi, server ikut bangun sendiri. Kalau Termux dibiarkan
+tertutup, Android mematikan prosesnya; begitulah cara kerjanya.
+
+```bash
+./scripts/autostart.sh     # manual, misal dari widget/skrip lain
+tail -f logs/autostart.log # catatan kapan dinyalakan
+```
+
+Di Termux, autostart juga memasang **wake-lock** (`termux-wake-lock`) supaya
+Android tidak membunuh server saat Termux ada di latar belakang. Untuk
+mematikannya: `termux-wake-unlock` di Termux.
 
 Saat start, model dimuat di latar belakang (`WARMUP=1`) supaya permintaan
 pertama tidak menanggung waktu muat model yang bisa beberapa menit. Matikan
