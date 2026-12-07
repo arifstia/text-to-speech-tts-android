@@ -70,7 +70,7 @@ sengaja **tidak** disertakan di repo.
 
 Berkas server ada di [`f5-server/`](f5-server/). Cara tercepat, gratis:
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/arifstia/laras-f5/blob/main/Laras-F5-Colab.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/arifstia/text-to-speech-tts-android/blob/main/f5-server/Laras-F5-Colab.ipynb)
 
 1. Buka tautan di atas → **Runtime → Change runtime type → T4 GPU**.
 2. Jalankan sel 1 → 2 → 3.

@@ -9,7 +9,7 @@ Isi folder:
 
 ## Colab (dipakai sekarang)
 
-1. Buka <https://colab.research.google.com/github/arifstia/laras-f5/blob/main/Laras-F5-Colab.ipynb>
+1. Buka <https://colab.research.google.com/github/arifstia/text-to-speech-tts-android/blob/main/f5-server/Laras-F5-Colab.ipynb>
 2. **Runtime → Change runtime type → T4 GPU**
 3. Jalankan sel 1 → 2 → 3
 4. Salin `https://xxxx.gradio.live` dari akhir sel 3
