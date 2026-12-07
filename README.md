@@ -7,6 +7,9 @@ cloud. Aplikasi Android terhubung lewat `http://127.0.0.1:8080`.
 Engine: **[Laras](https://github.com/Urdemonlord/laras-tts) v0.2.1** (Rust + ONNX Runtime,
 CPU-only) dengan bobot `anak10thn/pocket-tts-indonesian` (CC-BY-4.0).
 
+Repo: [github.com/arifstia/text-to-speech-tts-android](https://github.com/arifstia/text-to-speech-tts-android)
+· APK siap pasang ada di [Releases](https://github.com/arifstia/text-to-speech-tts-android/releases).
+
 ---
 
 ## Status proyek
