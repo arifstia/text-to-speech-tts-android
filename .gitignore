@@ -1,29 +1,18 @@
-.venv/
-models/
-cache/
-logs/
-run/
-uploads/
-data/output/
-data/history.jsonl
-ref/*.wav
-ref/*.mp3
-ref/*.m4a
-ref/*.ogg
-ref/*.flac
-ref/current.txt
-bin/laras
-__pycache__/
-*.pyc
-android/.gradle/
-android/build/
-android/app/build/
-android/local.properties
-
-# sample audio hasil suara (tidak dipublikasikan)
-data/samples/
-
-# keystore & kredensial build
+# Jangan pernah commit kunci penandatangan atau passwordnya
+keystore.properties
 *.jks
 *.keystore
-android/keystore.properties
+
+# Build & IDE
+.gradle/
+build/
+local.properties
+.idea/
+*.iml
+.DS_Store
+captures/
+
+# Python (f5-server)
+__pycache__/
+*.pyc
+.kotlin/
